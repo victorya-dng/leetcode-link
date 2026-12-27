@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0152-maximum-product-subarray](https://github.com/truongcongchua/leetcode-link/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/truongcongchua/leetcode-link/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/truongcongchua/leetcode-link/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 ## Binary Search
@@ -15,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0152-maximum-product-subarray](https://github.com/truongcongchua/leetcode-link/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/truongcongchua/leetcode-link/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/truongcongchua/leetcode-link/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 ## Longest Increasing Subsequence
