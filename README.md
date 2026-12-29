@@ -9,6 +9,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0152-maximum-product-subarray](https://github.com/truongcongchua/leetcode-link/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/truongcongchua/leetcode-link/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0368-largest-divisible-subset](https://github.com/truongcongchua/leetcode-link/tree/main/0368-largest-divisible-subset/) | Medium |
+| [0879-profitable-schemes](https://github.com/truongcongchua/leetcode-link/tree/main/0879-profitable-schemes/) | Hard |
 | [0918-maximum-sum-circular-subarray](https://github.com/truongcongchua/leetcode-link/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -20,6 +21,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0152-maximum-product-subarray](https://github.com/truongcongchua/leetcode-link/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/truongcongchua/leetcode-link/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0368-largest-divisible-subset](https://github.com/truongcongchua/leetcode-link/tree/main/0368-largest-divisible-subset/) | Medium |
+| [0879-profitable-schemes](https://github.com/truongcongchua/leetcode-link/tree/main/0879-profitable-schemes/) | Hard |
 | [0918-maximum-sum-circular-subarray](https://github.com/truongcongchua/leetcode-link/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
@@ -45,4 +47,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0368-largest-divisible-subset](https://github.com/truongcongchua/leetcode-link/tree/main/0368-largest-divisible-subset/) | Medium |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0879-profitable-schemes](https://github.com/truongcongchua/leetcode-link/tree/main/0879-profitable-schemes/) | Hard |
+## 0-1 Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0879-profitable-schemes](https://github.com/truongcongchua/leetcode-link/tree/main/0879-profitable-schemes/) | Hard |
 <!---LeetCode Topics End-->
