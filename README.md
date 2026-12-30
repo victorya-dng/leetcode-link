@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0805-split-array-with-same-average](https://github.com/truongcongchua/leetcode-link/tree/main/0805-split-array-with-same-average/) | Hard |
 | [0879-profitable-schemes](https://github.com/truongcongchua/leetcode-link/tree/main/0879-profitable-schemes/) | Hard |
 | [0918-maximum-sum-circular-subarray](https://github.com/truongcongchua/leetcode-link/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
+| [1155-number-of-dice-rolls-with-target-sum](https://github.com/truongcongchua/leetcode-link/tree/main/1155-number-of-dice-rolls-with-target-sum/) | Medium |
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
