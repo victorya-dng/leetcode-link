@@ -12,6 +12,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0805-split-array-with-same-average](https://github.com/truongcongchua/leetcode-link/tree/main/0805-split-array-with-same-average/) | Hard |
 | [0879-profitable-schemes](https://github.com/truongcongchua/leetcode-link/tree/main/0879-profitable-schemes/) | Hard |
 | [0918-maximum-sum-circular-subarray](https://github.com/truongcongchua/leetcode-link/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/truongcongchua/leetcode-link/tree/main/1981-minimize-the-difference-between-target-and-chosen-elements/) | Medium |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/truongcongchua/leetcode-link/tree/main/2218-maximum-value-of-k-coins-from-piles/) | Hard |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -27,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0879-profitable-schemes](https://github.com/truongcongchua/leetcode-link/tree/main/0879-profitable-schemes/) | Hard |
 | [0918-maximum-sum-circular-subarray](https://github.com/truongcongchua/leetcode-link/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [1155-number-of-dice-rolls-with-target-sum](https://github.com/truongcongchua/leetcode-link/tree/main/1155-number-of-dice-rolls-with-target-sum/) | Medium |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/truongcongchua/leetcode-link/tree/main/1981-minimize-the-difference-between-target-and-chosen-elements/) | Medium |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/truongcongchua/leetcode-link/tree/main/2218-maximum-value-of-k-coins-from-piles/) | Hard |
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
@@ -81,4 +83,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/truongcongchua/leetcode-link/tree/main/2218-maximum-value-of-k-coins-from-piles/) | Hard |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/truongcongchua/leetcode-link/tree/main/1981-minimize-the-difference-between-target-and-chosen-elements/) | Medium |
 <!---LeetCode Topics End-->
