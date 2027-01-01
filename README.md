@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/truongcongchua/leetcode-link/tree/main/1981-minimize-the-difference-between-target-and-chosen-elements/) | Medium |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/truongcongchua/leetcode-link/tree/main/2218-maximum-value-of-k-coins-from-piles/) | Hard |
 | [4040-minimum-operations-to-form-subset-sum-i](https://github.com/truongcongchua/leetcode-link/tree/main/4040-minimum-operations-to-form-subset-sum-i/) | Medium |
+| [4041-minimum-operations-to-form-subset-sum-ii](https://github.com/truongcongchua/leetcode-link/tree/main/4041-minimum-operations-to-form-subset-sum-ii/) | Hard |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -32,6 +33,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/truongcongchua/leetcode-link/tree/main/1981-minimize-the-difference-between-target-and-chosen-elements/) | Medium |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/truongcongchua/leetcode-link/tree/main/2218-maximum-value-of-k-coins-from-piles/) | Hard |
 | [4040-minimum-operations-to-form-subset-sum-i](https://github.com/truongcongchua/leetcode-link/tree/main/4040-minimum-operations-to-form-subset-sum-i/) | Medium |
+| [4041-minimum-operations-to-form-subset-sum-ii](https://github.com/truongcongchua/leetcode-link/tree/main/4041-minimum-operations-to-form-subset-sum-ii/) | Hard |
 ## Longest Increasing Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
